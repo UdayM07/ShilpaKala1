@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="wood_types">
+        <item>Soft Wood</item>
+        <item>Teak</item>
+        <item>Rosewood</item>
+        <item>Sandalwood</item>
+        <item>Other</item>
+    </string-array>
+</resources>
